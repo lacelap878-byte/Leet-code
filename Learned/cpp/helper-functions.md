@@ -20,3 +20,4 @@ public:
 ## Used in
 
 - [49 Group Anagrams](../../submissions/array-hashing/0049-Group_Anagrams.cpp) (reused my `isAnagram` from 242)
+- [125 Valid Palindrome](../../submissions/two-pointers/0125-Valid_Palindrome.cpp) (my own `isAlphanum`)

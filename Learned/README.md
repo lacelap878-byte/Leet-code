@@ -17,6 +17,7 @@ Ways to solve a problem. Files in `patterns/`.
 | [Sorting and comparing](patterns/sorting-and-comparing.md) | Sort both, then check they are equal |  | 242 Valid Anagram, 15 Nov 2026 |
 | [Grouping with a tick list](patterns/grouping-with-a-tick-list.md) | Start a group with the first unplaced word, add later matches, tick them |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Count as index](patterns/count-as-index.md) | Counts become indexes, so numbers come out in order without sorting |  | 347 Top K Frequent Elements, 17 Nov 2026 |
+| [Comparing from both ends](patterns/comparing-from-both-ends.md) | Partner of `i` is `n - 1 - i`; stop at `n / 2` |  | 125 Valid Palindrome, 26 Nov 2026 |
 
 ## Data structures
 
@@ -38,12 +39,14 @@ Syntax and language facts. Files in `cpp/`.
 |---|---|---|---|
 | [For each loop](cpp/for-each-loop.md) | `for (char c : s)` walks one thing, item by item | ✓ | Knew it; refreshed in 242 Valid Anagram, 15 Nov 2026 |
 | [Increment and decrement](cpp/increment-decrement.md) | `x++` adds 1, `x--` takes 1 away, also on one array box | ✓ | 242 Valid Anagram, 15 Nov 2026 |
-| [Letters are numbers](cpp/letters-are-numbers.md) | `c - 'a'` turns a letter into a box number 0 to 25 |  | 242 Valid Anagram, 15 Nov 2026 |
+| [Letters are numbers](cpp/letters-are-numbers.md) | `c - 'a'` turns a letter into a box number 0 to 25; ASCII ranges, `'0'` vs `0` |  | 242 Valid Anagram, 15 Nov 2026; used in 125 |
 | [Initialising arrays](cpp/initialising-arrays.md) | An array made inside a function starts with junk; `{}` sets every box to 0 |  | 242 Valid Anagram, 15 Nov 2026 |
 | [Braces and square brackets](cpp/braces-and-square-brackets.md) | `{ }` writes a list, `[ ]` picks one box |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Loop control](cpp/loop-control.md) | How a loop stops, `continue`, early `return`, where a line sits |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Helper functions](cpp/helper-functions.md) | My own function inside `Solution`, then call it |  | 49 Group Anagrams, 16 Nov 2026 |
 | [auto](cpp/auto.md) | C++ works out the type: one item of what is after the colon |  | 347 Top K Frequent Elements, 17 Nov 2026 |
+| [Integer division](cpp/integer-division.md) | `3 / 2` is 1: rounds down, which skips the middle for free |  | 125 Valid Palindrome, 26 Nov 2026 |
+| [Character functions](cpp/character-functions.md) | `tolower` and `isalnum` take one `char`; `+=` adds to the end |  | 125 Valid Palindrome, 26 Nov 2026 |
 
 ## Complexity
 
@@ -54,6 +57,7 @@ How fast or slow code is, and why. Files in `complexity/`.
 | [Loops in a row vs nested](complexity/loops-in-a-row-vs-nested.md) | In a row they add, nested they multiply | ✓ | 242 Valid Anagram, 15 Nov 2026 |
 | [Nested does not always multiply](complexity/loops-in-a-row-vs-nested.md#nested-does-not-always-multiply) | Add up how often the inner loop runs |  | 347 Top K Frequent Elements, 17 Nov 2026 |
 | [Time Limit Exceeded](complexity/tle.md) | Too slow for a test, not a wrong answer; I count it as wrong |  | 49 Group Anagrams, 16 Nov 2026 |
+| [Space complexity](complexity/space-complexity.md) | Only the extra memory I make counts; does it grow with the input? |  | 125 Valid Palindrome, 26 Nov 2026 |
 
 ## How to find something
 

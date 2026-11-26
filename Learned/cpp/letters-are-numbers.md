@@ -28,6 +28,19 @@ Subtracting two `char`s gives an `int`. You cannot subtract whole words; a loop 
 
 Another option: `int count[128]{}` and `count[c]++` with no subtraction. A bigger array, same idea.
 
+## Where each group starts and stops
+
+| characters | first | last |
+|---|---|---|
+| `'0'` to `'9'` | 48 | 57 |
+| `'A'` to `'Z'` | 65 | 90 |
+| `'a'` to `'z'` | 97 | 122 |
+
+- Uppercase comes **before** lowercase, and there are symbols (91 to 96) between them. So one range from `'A'` to `'z'` would let symbols through.
+- `'0'` with quotes is the character (48). `0` without quotes is the number zero. `c >= 0 && c <= 9` checks the wrong thing; use `'0'` and `'9'`.
+- I can compare with the characters directly (`c >= 'a'`), no need to remember the numbers. `int x = c;` gives the number if I want it.
+
 ## Used in
 
 - [242 Valid Anagram](../../submissions/array-hashing/0242-Valid_Anagram.cpp) (seen, not used yet)
+- [125 Valid Palindrome](../../submissions/two-pointers/0125-Valid_Palindrome.cpp) (ranges for letters and digits)
