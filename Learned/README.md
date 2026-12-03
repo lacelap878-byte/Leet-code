@@ -18,6 +18,8 @@ Ways to solve a problem. Files in `patterns/`.
 | [Grouping with a tick list](patterns/grouping-with-a-tick-list.md) | Start a group with the first unplaced word, add later matches, tick them |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Count as index](patterns/count-as-index.md) | Counts become indexes, so numbers come out in order without sorting |  | 347 Top K Frequent Elements, 17 Nov 2026 |
 | [Comparing from both ends](patterns/comparing-from-both-ends.md) | Partner of `i` is `n - 1 - i`; stop at `n / 2` |  | 125 Valid Palindrome, 26 Nov 2026 |
+| [Matching pairs with a stack](patterns/matching-pairs-with-a-stack.md) | Push openers; a closer must match the top, then pop; empty at the end |  | 20 Valid Parentheses, 3 Dec 2026 |
+| [One job per data structure](patterns/one-job-per-data-structure.md) | Ask "what question do I need answered now?", use the tool for that question |  | 20 Valid Parentheses, 3 Dec 2026 |
 
 ## Data structures
 
@@ -26,7 +28,8 @@ Containers that store things for me. Files in `data-structures/`.
 | Idea | In one line | Can explain | First met |
 |---|---|---|---|
 | [unordered_set](data-structures/unordered-set.md) | Remembers **whether** I have seen a value |  | 217 Contains Duplicate, 14 Nov 2026 |
-| [unordered_map](data-structures/unordered-map.md) | Remembers a number for each key, like my paper list |  | 242 Valid Anagram, 15 Nov 2026; used in 347 |
+| [unordered_map](data-structures/unordered-map.md) | Pairs each key with a value; also a lookup table; `[ ]` adds missing keys |  | 242 Valid Anagram, 15 Nov 2026; used in 347, 20 |
+| [stack](data-structures/stack.md) | Pile of plates: push, top, pop, only at the top; check `.empty()` first |  | 20 Valid Parentheses, 3 Dec 2026 |
 | [Vector vs array](data-structures/vector.md#vector-vs-array) | A vector knows its size and can grow |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Vector with a set size](data-structures/vector.md#vector-with-a-set-size) | `vector<bool> placed(n, false)`: n boxes, all false |  | 49 Group Anagrams, 16 Nov 2026 |
 | [Vector of vectors](data-structures/vector-of-vectors.md) | A list of lists: `result[0][1]` |  | 49 Group Anagrams, 16 Nov 2026 |

@@ -1,6 +1,6 @@
 # unordered_map
 
-**In one line:** my paper list in code: each key is paired with a number.
+**In one line:** a dictionary: each key is paired with a value (a number, a character, anything).
 
 ## Syntax
 
@@ -33,6 +33,22 @@ for (int v : nums) {
 - Unlike an array, the keys can be any number, negatives included. No `- 'a'` step is needed.
 - "Unordered" means the rows are kept in no particular order. That is fine, because I find a row by its key, never by its position.
 
+## A map as a lookup table
+
+The value does not have to be a count. In 20 Valid Parentheses the map pairs each closing bracket with its opening partner:
+
+```cpp
+unordered_map<char, char> remember = {{')', '('}, {'}', '{'}, {']', '['}};
+
+remember.count(')');   // 1: ')' is a key
+remember.count('(');   // 0: '(' is not a key
+remember[')'];         // gives '('
+```
+
+- Each `{key, value}` is one pair. Key first.
+- `.count(k)` answers "is `k` a key?" without changing the map.
+- **Trap:** `[ ]` with a key that is not in the map quietly **adds** that key with an empty value. So `remember['(']` gives an empty character and also changes `remember`. Check with `.count()` first, or only use `[ ]` on keys I know are there.
+
 ## Going through every row
 
 ```cpp
@@ -52,3 +68,4 @@ An [unordered_set](unordered-set.md) only remembers **whether** I have seen some
 
 - [242 Valid Anagram](../../submissions/array-hashing/0242-Valid_Anagram.cpp) (seen, not used yet)
 - [347 Top K Frequent Elements](../../submissions/array-hashing/0347-Top_K_Frequent_Elements.cpp) (counting numbers)
+- [20 Valid Parentheses](../../submissions/stack/0020-Valid_Parentheses.cpp) (lookup table: closing → opening)
